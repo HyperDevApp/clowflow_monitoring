@@ -1,0 +1,21 @@
+{
+  "watch_path": "~/.openclaw",
+  "log_dir": "~/.clowflow_monitoring/logs",
+  "ignore_patterns": [
+    "*.log",
+    "*.err.log",
+    ".git/*",
+    "__pycache__/*",
+    "*.pyc"
+  ],
+  "snapshot_interval_seconds": 300,
+  "max_log_files": 30,
+  "log_file_contents": false,
+  "alert_on_sensitive_files": [
+    "openclaw.json",
+    "auth.json",
+    "auth-profiles.json",
+    "paired.json",
+    "device.json"
+  ]
+}
